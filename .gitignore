@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Next.js
+node_modules/
+.next/
+
+# Generated/cache files
+cache/
+
+# Raw data
+data/raw/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated map previews
+data/*.html
