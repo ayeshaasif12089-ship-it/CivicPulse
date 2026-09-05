@@ -685,7 +685,7 @@ def create_risk_map():
             center.x,
         ],
         zoom_start=10,
-        tiles="CartoDB positron",
+        tiles="OpenStreetMap",
         control_scale=True,
     )
 
@@ -858,7 +858,7 @@ def create_hotspot_map(minimum_risk=0.0):
                 74.3587,
             ],
             zoom_start=10,
-            tiles="CartoDB positron",
+            tiles="OpenStreetMap",
         )
 
         return m.get_root().render()
@@ -939,7 +939,7 @@ def create_hotspot_map(minimum_risk=0.0):
             center.x,
         ],
         zoom_start=10,
-        tiles="CartoDB positron",
+        tiles="OpenStreetMap",
         control_scale=True,
     )
 
